@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="hero" id="top">
       <p className="hero-badge">
         <span className="hero-dot" aria-hidden="true" />
-        Backend &amp; Smart Contract Developer, Johannesburg
+        Full-Stack Developer · Backend &amp; Smart Contracts, Johannesburg
       </p>
       <h1 className="hero-title">Building on&#8209;chain, for humans.</h1>
       <div className="hero-bottom">

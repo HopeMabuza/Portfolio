@@ -6,7 +6,7 @@ const screenshots = { growfi: growFiImg };
 
 export default function Projects() {
   return (
-    <Section id="work" title="Selected work" sub="Two projects, in depth.">
+    <Section id="work" title="Selected work" sub="Three projects, in depth.">
       <div className="case-list">
         {projects.map((p) => (
           <article className="case" key={p.id}>

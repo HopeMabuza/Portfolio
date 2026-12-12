@@ -1,10 +1,10 @@
 // All portfolio text lives here. Edit content in this file only.
 
 export const intro =
-  "I build secure, upgradeable smart contracts and the backend APIs behind them. I've shipped five production systems as a freelancer, including two platforms live on BNB Chain mainnet.";
+  "I build full-stack web products, from backend APIs and secure smart contracts to the React frontends people use. I've shipped five production systems as a freelancer, from traditional web platforms to two apps live on BNB Chain mainnet.";
 
 export const availability =
-  'Open to backend, smart contract and blockchain developer roles. Remote, hybrid or in-person in Johannesburg, and open to relocation.';
+  'Open to full-stack, backend, smart contract and blockchain developer roles. Remote, hybrid or in-person in Johannesburg, and open to relocation.';
 
 export const links = {
   email: 'hopemabuzadev@gmail.com',
@@ -67,6 +67,30 @@ export const projects = [
     stack: ['Express.js', 'TypeScript', 'MongoDB', 'Mongoose', 'JWT', 'SIWE', 'wagmi', 'OpenAPI 3.0', 'Mintlify'],
     note: 'Client work is confidential, so no code or links are shared.',
   },
+  {
+    id: 'events',
+    title: 'Event Registration Platform',
+    tagline: 'Participant registration and application platform for events, live in production',
+    meta: 'Freelance client project · Team project · 2026',
+    hasScreenshot: false,
+    summary:
+      'A web platform where people apply to take part in events and organisers review their applications. A traditional web app with no blockchain, and it has served real applicants.',
+    role:
+      'Backend developer in a 3-person team. The team built the admin review workflows, notifications, Google Drive integration, the public events endpoint and the project setup.',
+    builtLabel: 'What I built',
+    built: [
+      'Passwordless magic-link login with single-use, expiring tokens, sent by email through Resend',
+      'JWT authentication and role-based access control using Passport strategies, guards and a custom @Roles() decorator',
+      'Application submission logic: status changes, review messages and flagging duplicate applications',
+      'A geocoding service built from scratch with OpenStreetMap/Nominatim that finds venue coordinates automatically and skips virtual events',
+      'Data-migration scripts that can safely run more than once against the production database',
+      'Prisma schema additions, plus a fix for duplicate accounts by normalising email case',
+    ],
+    extra: null,
+    tested: 'Unit tests with Jest, including the geocoding service.',
+    stack: ['NestJS', 'TypeScript', 'Prisma', 'MongoDB', 'JWT', 'Passport', 'Resend', 'Jest', 'Swagger'],
+    note: 'Client work is confidential, so no code or links are shared.',
+  },
 ];
 
 export const skills = [
@@ -77,11 +101,11 @@ export const skills = [
   { label: 'Languages', items: 'TypeScript, JavaScript, Solidity, Python, Java' },
   { label: 'Networks', items: 'BNB Chain, Base, Ethereum Sepolia' },
   { label: 'Tools', items: 'Git, GitHub, GitLab, Agile/Scrum' },
-  { label: 'Frontend (working knowledge)', items: 'React, Next.js, Vite' },
+  { label: 'Frontend', items: 'React, Next.js, Vite, Tailwind CSS, HTML, CSS' },
 ];
 
 export const experience = [
-  { title: 'Freelance Full-Stack Developer', org: "Africa's Blockchain Club", period: 'Mar 2026 – Present', desc: 'Backend and smart contract work for clients across DeFi, Web3 payments and web platforms. Five production systems shipped, including two live on BNB Chain mainnet.' },
+  { title: 'Freelance Full-Stack Developer', org: "Africa's Blockchain Club", period: 'Mar 2026 – Present', desc: 'Full-stack work for clients across DeFi, Web3 payments and traditional web platforms, led by backend and smart contracts. Five production systems shipped, including two live on BNB Chain mainnet.' },
   { title: 'Blockchain Developer Cohort Member', org: "Africa's Blockchain Club", period: 'Jan 2026 – Mar 2026', desc: 'Full-stack blockchain training: Solidity, Hardhat testing and backend integration. Moved into paid freelance work within two months.' },
   { title: 'Team1 Collaborator', org: 'Avalanche Team1', period: 'Aug 2026 – Present', desc: 'Help host community events and deliver workshops to grow the Avalanche developer community.' },
   { title: 'Blockchain Training Facilitator', org: 'University of Johannesburg', period: '2026', desc: 'Delivered a guest lecture and Solidity sessions for the SA-Swiss Bilateral Research Chair in Blockchain Technology, covering Ethereum, dApps and real-world use cases with hands-on coding.' },

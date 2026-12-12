@@ -3,7 +3,7 @@ import { availability, links } from '../content';
 export default function Contact() {
   return (
     <section className="contact" id="contact">
-      <h2 className="contact-title">Looking for a backend or smart contract developer?</h2>
+      <h2 className="contact-title">Looking for a full-stack, backend or smart contract developer?</h2>
       <p className="contact-text">{availability}</p>
       <div className="contact-actions">
         <a href={`mailto:${links.email}`} className="btn btn-white">{links.email}</a>
